@@ -10,6 +10,4 @@ Adriano Marini (adrianomarini)
 
 Garry Bullock (GarryBullock)
 
-Abdullah Alghamdi (abdullah-alghamdi)
-
 Conner Dunn (nettapper)
