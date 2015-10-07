@@ -1,13 +1,17 @@
 Welcome to the cuddly-quack wiki!
 
 The team consists of:
+* Carson McLean (palmpilot71)
+* Daniel Haberstock (dhaberst)
+* Adriano Marini (adrianomarini)
+* Garry Bullock (GarryBullock)
+* Conner Dunn (nettapper)
 
-Carson McLean (palmpilot71)
+# Reference Documentation
+* Use Stories
 
-Daniel Haberstock (dhaberst)
-
-Adriano Marini (adrianomarini)
-
-Garry Bullock (GarryBullock)
-
-Conner Dunn (nettapper)
+#Project Part 2
+1. Requirements Specification
+2. User Interface Mockup and Storyboard
+3. Release Planning
+4. Glossary and Information Sources
