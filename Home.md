@@ -8,7 +8,7 @@ The team consists of:
 * Conner Dunn (nettapper)
 
 # Reference Documentation
-* Use Stories
+* [[User Stories|User-Stories]]
 
 #Project Part 2
 1. Requirements Specification
