@@ -1,7 +1,7 @@
 #Inventory
 
 #### US01.01.01: As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.
-##### Use Case 1:  AddToInventory
+##### Use Case 1:  AddItem
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
@@ -9,11 +9,11 @@
 | **Trigger** | Owner has an item that they would like to trade |
 | **PreCondition** | Owner knows name, quantity, quality, category, shareable status, and comments for an item |
 | **PostCondition**| Item is added to an Owner’s inventory list. |
-| **Flow** | |
-| **Exceptions** | | 
-| **Includes**| BrowseInventory|
+| **Flow** | 1. User indicates that they would like to add an item <br> 2. System prompts for Name, Quantity, Quality, Category, Shareable status, and Comments <br> 3. User will enter details of the item <br> 4. System will save details and add item to Owner’s inventory list  |
+| **Exceptions** | 3. User does not fill out mandatory fields <br> 3.1 System prompts again for details <br> 3.2 User enters details <br> 3.3 System saves details <br> 4. System is unable to save <br> 4.1Item is not stored, and presents error to user  | 
+| **Includes**| BrowseInventory |
 | **Extends** | |
-| **Related Artifacts** | //Link to storyboard |
+| **Related Artifacts** | |
 ##### Test Cases
 
 ####  US01.02.01: As an owner, I want to view my inventory and its details. 
@@ -22,7 +22,7 @@
 |---|---|  
 | **Participating Actors** | Owner |
 | **Goal** | View a list of inventory |
-| **Trigger** |  Owner wants to see what items they have, and details about them|
+| **Trigger** |  Owner wants to see what items they have, and details about them |
 | **PreCondition** | Owner needs to have items in their inventory |
 | **PostCondition**| On success, inventory displayed for user to see details of their belongings |
 | **Flow** | 1. User Opens app <br> 2. User requests information from system <br> 3. System requests information from external database <br> 4. System displays inventory contents|
@@ -51,13 +51,13 @@
 
 
 #### US01.03.01: As an owner, not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be. As an owner, I might use them for trades.
-##### Use Case 4:  Item Sharing
+##### Use Case 4:  PublicSetting
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
 | **Goal** | Owner can hide items from borrowers, but use them to trade |
 | **Trigger** | Owner does not want to openly list an item for trade |
-| **PreCondition** | Has an item to hide|
+| **PreCondition** | Has an item to hide |
 | **PostCondition**| Owner has an item hidden from others, but still tradeable |
 | **Flow** | 1. User navigates inventory list <br.> 2. User selects item to hide <br> 3. System sets item to hidden |
 | **Exceptions** | | 
@@ -229,49 +229,33 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US03.01.02:As an borrower, I want to search/browse the inventories of my friends by category.
-##### Use Case 15:  
+####US03.01.03: As an borrower, I want to search/browse the inventories of my friends by textual query. | US03.01.02:As an borrower, I want to search/browse the inventories of my friends by category.
+##### Use Case 15: SearchFriendsInventory
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |  |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |  |
-| **Exceptions** | | 
-| **Includes**| |
-| **Extends** | |
-| **Related Artifacts** |  |
-##### Test Cases
-
-####US03.01.03: As an borrower, I want to search/browse the inventories of my friends by textual query.
-##### Use Case 16:  
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** |  |
-| **Goal** |  |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |  |
-| **Exceptions** | | 
+| **Participating Actors** | Owner, Friend |
+| **Goal** | Owner is able to textually or categorically search items contained in inventories of their Friends  |
+| **Trigger** | User initiates search for items in friends’ inventories |
+| **PreCondition** | User is aware of the textual query or category they would like to search for |
+| **PostCondition**| System displays information based on the query content |
+| **Flow** | 1. Owner indicates they would like to search their friends’ inventory <br> 2. System prompts for either textual query or category of vehicle <br> 3. User enters textual query or category of vehicle <br> 4. System searches Friends’ inventories and displays items matching query |
+| **Exceptions** | 4. Nothing is found <br> 4.1 System displays message indicating nothing was found | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
 
 ####US03.02.01: As an owner, any of my publicly shared items will be browseable / searchable by my friends.
-##### Use Case 17:  
+##### Use Case 16:  MakeItemsVisible
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |  |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |  |
-| **Exceptions** | | 
+| **Participating Actors** | Owner, Friends |
+| **Goal** | Public items are visible to Owner’s friends |
+| **Trigger** | One of Owner’s friends indicates they would like to view inventory OR One of Owner’s friends searches for a query that matches something in Owner’s inventory |
+| **PreCondition** | Owner has public items in their inventory |
+| **PostCondition**| Owner’s friend is able to view items from inventory |
+| **Flow** | 1. Owner’s friend either searches or indicates intent to view Owner’s inventory <br> 2. System selects items from my inventory that (match query if searching and) are public and displays them |
+| **Exceptions** | 2. Owner has no public items <br> 2.1 a) If search was performed, no results from Owner’s inventory are displayed <br> 2.1 b) If viewing inventory, no items are displayed. | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -280,7 +264,7 @@
 
 #Trade with Friends
 ####US04.01.01: As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
-##### Use Case 18: TradeWithFriend
+##### Use Case 17: TradeWithFriend
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Borrower, Friend |
@@ -296,7 +280,7 @@
 ##### Test Cases
 
 ####US04.02.01: As an owner, when a borrower offers a trade I will be notified of the trade.
-##### Use Case 19:  Notify
+##### Use Case 18:  Notify
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner, Borrower |
@@ -312,7 +296,7 @@
 ##### Test Cases
 
 ####US04.03.01: As an owner, I can accept or decline a trade.
-##### Use Case 20:  RespondToTrade
+##### Use Case 19:  RespondToTrade
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
@@ -328,7 +312,7 @@
 ##### Test Cases
 
 ####US04.04.01: As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
-##### Use Case 21:  CounterTrade
+##### Use Case 20:  CounterTrade
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner, Friend |
@@ -344,7 +328,7 @@
 ##### Test Cases
 
 #####US04.05.01: As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
-##### Use Case 22: EditTrade
+##### Use Case 21: EditTrade
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -360,7 +344,7 @@
 ##### Test Cases
 
 ####US04.06.01: As a borrower, when composing a trade or counter-trade I can delete the trade
-##### Use Case 23: DeleteTrade
+##### Use Case 22: DeleteTrade
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Borrower |
@@ -376,7 +360,7 @@
 ##### Test Cases
 
 #####US04.07.01: As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
-##### Use Case 24: EmailParties
+##### Use Case 23: EmailParties
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner, Friend |
@@ -391,7 +375,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 ####US04.08.01: As an owner or borrower, I can browse all past and current trades involving me | US04.09.01: As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
-##### Use Case 25:  SeeTrades
+##### Use Case 24:  SeeTrades
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -409,7 +393,7 @@
 
 #Photographs of Items
 #####US06.01.01: As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.
-##### Use Case 26: AddPhoto
+##### Use Case 25: AddPhoto
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
@@ -425,7 +409,7 @@
 ##### Test Cases
 
 ####US06.02.01: As an owner, I want to view any attached photograph for an item.
-##### Use Case 27: ViewPhoto
+##### Use Case 26: ViewPhoto
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
@@ -441,7 +425,7 @@
 ##### Test Cases
 
 ####US06.03.01: As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.
-##### Use Case 28: DeletePhoto
+##### Use Case 27: DeletePhoto
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
@@ -457,7 +441,7 @@
 ##### Test Cases
 
 ####US06.04.01: As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
-##### Use Case 29: RestrictImageSize
+##### Use Case 28: RestrictImageSize
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | System Admin |
@@ -473,7 +457,7 @@
 ##### Test Cases
 
 ####US06.05.01: As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.
-##### Use Case 30:  
+##### Use Case 29:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Borrower |
@@ -490,7 +474,7 @@
 
 #Offline Behaviour
 ####US09.01.01: As an owner, I want to make inventory items while offline, and push changes once I get connectivity.
-##### Use Case 31: AddItemOffline
+##### Use Case 30: AddItemOffline
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
@@ -506,7 +490,7 @@
 ##### Test Cases
 
 ####US09.02.01: As a borrower, I want to make trades while offline, and push changes online once I get connectivity.
-##### Use Case 32: MakeTradesOffline
+##### Use Case 31: MakeTradesOffline
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Borrower (Owner), Friend |
@@ -522,7 +506,7 @@
 ##### Test Cases
 
 #####US09.03.01: As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
-##### Use Case 33: BrowseFriendsOffline
+##### Use Case 32: BrowseFriendsOffline
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Borrower (Owner) |
@@ -541,7 +525,7 @@
 
 #Configuration
 ####US10.01.01: As a user, I should be to specify if I download images or not.
-##### Use Case 34: DownloadImagePreference
+##### Use Case 33: DownloadImagePreference
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -557,7 +541,7 @@
 ##### Test Cases
 
 ####US10.02.01: As a user, I should be to edit my profile.
-##### Use Case 35: EditProfile
+##### Use Case 34: EditProfile
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User  |
