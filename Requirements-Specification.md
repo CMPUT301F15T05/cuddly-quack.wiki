@@ -1,3 +1,4 @@
+#Inventory
 
 #### US01.01.01: As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments. | US01.06.01 As an owner, I want the category for an item to be one of 10 relevant categories for <Thing>.
 ##### Use Case 1:  Add Item
@@ -8,8 +9,8 @@
 | **Trigger** | Owner has an item that they would like to trade |
 | **PreCondition** | Owner knows name, quantity, quality, category, shareable status, and comments for an item |
 | **PostCondition**| Item is added to an Owner’s inventory list. |
-| **Flow** | 1. User indicates that they would like to add an item <br> 2. System prompts for Name, Quantity, Quality, Category Selection, Shareable status, and Comments <br> 3. User will enter details of the item <br> 4. System will save details and add item to Owner’s inventory list  |
-| **Exceptions** | 3. User does not fill out mandatory fields <br> 3.1 System prompts again for details <br> 3.2 User enters details <br> 3.3 System saves details <br> 4. System is unable to save <br> 4.1Item is not stored, and presents error to user  | 
+| **Flow** | 1. Owner indicates that they would like to add an item <br> 2. System prompts for Name, Quantity, Quality, Category Selection, Shareable status, and Comments <br> 3. Owner will enter details of the item <br> 4. System will save details and add item to Owner’s inventory list  |
+| **Exceptions** | 3. Owner does not fill out mandatory fields <br> 3.1 System prompts again for details <br> 3.2 Owner enters details <br> 3.3 System saves details <br> 4. System is unable to save <br> 4.1Item is not stored, and presents error to owner  | 
 | **Includes**| Browse Inventory |
 | **Extends** | |
 | **Related Artifacts** | |
@@ -23,9 +24,9 @@
 | **Goal** | View a list of inventory |
 | **Trigger** |  Owner wants to see what items they have, and details about them |
 | **PreCondition** | Owner needs to have items in their inventory |
-| **PostCondition**| On success, inventory displayed for user to see details of their belongings |
-| **Flow** | 1. User Opens app <br> 2. User requests information from system <br> 3. System requests information from external database <br> 4. System displays inventory contents|
-| **Exceptions** | 4.1 If user has an empty inventory, nothing is displayed | 
+| **PostCondition**| On success, inventory displayed for owner to see details of their belongings |
+| **Flow** | 1. Owner Opens app <br> 2. Owner requests information from system <br> 3. System requests information from external database <br> 4. System displays inventory contents|
+| **Exceptions** | 4.1 If owner has an empty inventory, nothing is displayed | 
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -58,7 +59,7 @@
 | **Trigger** | Owner does not want to openly list an item for trade |
 | **PreCondition** | Has an item to hide |
 | **PostCondition**| Owner has an item hidden from others, but still tradeable |
-| **Flow** | 1. User navigates inventory list <br> 2. User selects item to hide <br> 3. System sets item to hidden |
+| **Flow** | 1. Owner navigates inventory list <br> 2. Owner selects item to hide <br> 3. System sets item to hidden |
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
@@ -75,8 +76,8 @@
 | **Trigger** | Owner wants to edit item information |
 | **PreCondition** | Owner has at least one item |
 | **PostCondition**| Item description and details are updated |
-| **Flow** | 1. User selects an item to update <br> 2. System prompts user to edit existing information <br> 3. User inputs new information <br> 4. System updates and displays new info |
-| **Exceptions** | 2.1 User cancels modification <br> 2.2 System closes prompt and does not edit data <br> 4.1 System fails to save new data <br> 4.2 System restores previous data | 
+| **Flow** | 1. Owner selects an item to update <br> 2. System prompts Owner to edit existing information <br> 3. Owner inputs new information <br> 4. System updates and displays new info |
+| **Exceptions** | 2.1 Owner cancels modification <br> 2.2 System closes prompt and does not edit data <br> 4.1 System fails to save new data <br> 4.2 System restores previous data | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -108,8 +109,8 @@
 | **Trigger** | Owner chooses to add a new item |
 | **PreCondition** | Owner is aware of the app and has knowledge of what they want to accomplish |
 | **PostCondition**| Owner adds an item with minimal navigation |
-| **Flow** | 1. User selects to add an item <br> 2. System prompts Owner for information <br> 3. Owner enters information <br> 4. System saves item |
-| **Exceptions** | 4.1 System fails to save item <br> 4.2 System notifies user <br> 4.3 User dismisses notification <br> 4.4 Nothing is saved | 
+| **Flow** | 1. Owner selects to add an item <br> 2. System prompts Owner for information <br> 3. Owner enters information <br> 4. System saves item |
+| **Exceptions** | 4.1 System fails to save item <br> 4.2 System notifies owner <br> 4.3 Owner dismisses notification <br> 4.4 Nothing is saved | 
 | **Includes**| Modify Items |
 | **Extends** |  |
 | **Related Artifacts** |  |
@@ -196,18 +197,17 @@
 | **Extends** | User Profile  |
 | **Related Artifacts** |  |
 ##### Test Cases
-#Browse Search Inventories of Friends
-
+#Browse & Search Inventories of Friends
 ####US03.01.01: As a borrower, I want to search the inventories of my friends. | US03.01.03: As an borrower, I want to search/browse the inventories of my friends by textual query. | US03.01.02: As an borrower, I want to search/browse the inventories of my friends by category.
 ##### Use Case 13: Search Friends Inventory
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner, Friend |
 | **Goal** | Owner is able to textually or categorically search items contained in inventories of their Friends  |
-| **Trigger** | User initiates search for items in friends’ inventories |
-| **PreCondition** | User is aware of the textual query or category they would like to search for |
+| **Trigger** | Owner initiates search for items in friends’ inventories |
+| **PreCondition** | Owner is aware of the textual query or category they would like to search for |
 | **PostCondition**| System displays information based on the query content |
-| **Flow** | 1. Owner indicates they would like to search their friends’ inventory <br> 2. System prompts for either textual query or category of vehicle <br> 3. User enters textual query or category of vehicle <br> 4. System searches Friends’ inventories and displays items matching query |
+| **Flow** | 1. Owner indicates they would like to search their friends’ inventory <br> 2. System prompts for either textual query or category of vehicle <br> 3. Owner enters textual query or category of vehicle <br> 4. System searches Friends’ inventories and displays items matching query |
 | **Exceptions** | 4. Nothing is found <br> 4.1 System displays message indicating nothing was found | 
 | **Includes**| |
 | **Extends** | |
@@ -281,7 +281,7 @@
 ##### Test Cases
 
 ####US04.04.01: As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
-##### Use Case 18:  Counter Trade
+##### Use Case 18:  Counter A Trade
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner, Friend |
@@ -297,7 +297,7 @@
 ##### Test Cases
 
 #####US04.05.01: As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
-##### Use Case 19: EditTrade
+##### Use Case 19: Edit Trade
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -313,7 +313,7 @@
 ##### Test Cases
 
 ####US04.06.01: As a borrower, when composing a trade or counter-trade I can delete the trade
-##### Use Case 20: DeleteTrade
+##### Use Case 20: Delete Trade
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Borrower |
@@ -321,7 +321,7 @@
 | **Trigger** | A borrower indicates they would like to delete a proposed trade |
 | **PreCondition** | Borrower is aware of the fact that they would like to cancel it |
 | **PostCondition**| The trade is cancelled |
-| **Flow** | 1. User indicates they would like to cancel a pending trade they are entering information into <br> 2. System acknowledges delete and asks for confirmation <br> 3. User confirms <br> 4. The trade is deleted from the system.  |
+| **Flow** | 1. Borrower indicates they would like to cancel a pending trade they are entering information into <br> 2. System acknowledges delete and asks for confirmation <br> 3. Borrower confirms <br> 4. The trade is deleted from the system.  |
 | **Exceptions** | | 
 | **Includes**| Trade With Friend |
 | **Extends** | |
@@ -329,7 +329,7 @@
 ##### Test Cases
 
 #####US04.07.01: As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
-##### Use Case 21: EmailParties
+##### Use Case 21: Email Parties
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner, Friend |
@@ -337,7 +337,7 @@
 | **Trigger** | An Owner accepts a trade |
 | **PreCondition** | Owner desires to accept a trade that is offered to them |
 | **PostCondition**| Owner and Friend are notified of success and the instructions of how to continue |
-| **Flow** | 1. Owner accepts trade that is offered to them <br> 2. System acknowledges acceptance of trade and prompts user for additional instructions <br> 3. User enters information about how to complete the trade <br> 4. The system sends an email with this information to the Owner and to the Friend. |
+| **Flow** | 1. Owner accepts trade that is offered to them <br> 2. System acknowledges acceptance of trade and prompts Owner for additional instructions <br> 3. Owner enters information about how to complete the trade <br> 4. The system sends an email with this information to the Owner and to the Friend. |
 | **Exceptions** | | 
 | **Includes**| Trade With Friend |
 | **Extends** | Respond To Trade |
@@ -369,11 +369,11 @@
 |---|---|  
 | **Participating Actors** | Owner |
 | **Goal** | A photo describing the item that is available is added to its file |
-| **Trigger** | User indicates they would like to add a photo to an item |
-| **PreCondition** | User knows which item they would like to add a photo to and has a photo or the ability to take a photo |
+| **Trigger** | Owner indicates they would like to add a photo to an item |
+| **PreCondition** | Owner knows which item they would like to add a photo to and has a photo or the ability to take a photo |
 | **PostCondition**| The item has a photo added to it |
-| **Flow** | 1. User indicates they would like to add a photo to an item <br> 2. System prompts the user to take or upload a photo <br> 3. User chooses or takes a photo for the item <br> 4. System saves photo to the item’s file |
-| **Exceptions** | 4. Image is too large <br> 4.1 The system throws an error to the user <br> 4.2 The user responds to the error <br> 4.3 Nothing is added and system exits | 
+| **Flow** | 1. Owner indicates they would like to add a photo to an item <br> 2. System prompts the owner to take or upload a photo <br> 3. Owner chooses or takes a photo for the item <br> 4. System saves photo to the item’s file |
+| **Exceptions** | 4. Image is too large <br> 4.1 The system throws an error to the owner <br> 4.2 The owner responds to the error <br> 4.3 Nothing is added and system exits | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -389,7 +389,7 @@
 | **PreCondition** | Owner is aware of which item they would like to view photos for |
 | **PostCondition**| Owner is able to view pictures that are displayed |
 | **Flow** | 1. Owner selects item for which they would like to view photos <br> 2. System fetches and displays all photos for an item |
-| **Exceptions** | 2. No photos exist <br> 2.1 System generates an error for the user | 
+| **Exceptions** | 2. No photos exist <br> 2.1 System generates an error for the owner | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -401,11 +401,11 @@
 |---|---|  
 | **Participating Actors** | Owner |
 | **Goal** | Delete image from item |
-| **Trigger** | User indicates they would like to delete an image |
-| **PreCondition** | User is unhappy with an image and is aware of which image to delete |
+| **Trigger** | Owner indicates they would like to delete an image |
+| **PreCondition** | Owner is unhappy with an image and is aware of which image to delete |
 | **PostCondition**| The picture is no longer available on the item |
 | **Flow** | 1. Owner indicates they would like to remove an image from an item <br> 2. The system asks for confirmation <br> 3. The Owner confirms their intent <br> 4. The system removes the photo and leaves the option for a new photo to be re-added  |
-| **Exceptions** | 3. The user does not confirm their intent <br> 3.1 The system takes no action <br> 4. System is unable to delete photo <br> 4.1 Photo remains and the system notifies the user | 
+| **Exceptions** | 3. The Owner does not confirm their intent <br> 3.1 The system takes no action <br> 4. System is unable to delete photo <br> 4.1 Photo remains and the system notifies the Owner | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -450,11 +450,11 @@
 |---|---|  
 | **Participating Actors** | Owner |
 | **Goal** | Make changes in inventory without connection |
-| **Trigger** | The user indicates they would like to add an inventory item |
-| **PreCondition** | The user is aware of the item they would like to add, and the information about the item they will need to add.|
+| **Trigger** | The owner indicates they would like to add an inventory item |
+| **PreCondition** | The owner is aware of the item they would like to add, and the information about the item they will need to add.|
 | **PostCondition**| The item is added or edited locally and is synced to the server when a connection is available |
-| **Flow** | 1. User indicates they would like to add an item to their inventory. <br> 2. The system prompts the user for information about the item <br> 3. The user enters all information that they have about the item <br> 4. The system attempts to sync the data to the server, only to find that there is no connection, and gives the user a warning <br> 5. The owner acknowledges the warning <br> 6. The system locally caches the information and will sync the information when a connection is returned |
-| **Exceptions** | 6. System is unable to push changes <br> 6.1 User is notified and the items are continued to be stored locally. | 
+| **Flow** | 1. Owner indicates they would like to add an item to their inventory. <br> 2. The system prompts the owner for information about the item <br> 3. The owner enters all information that they have about the item <br> 4. The system attempts to sync the data to the server, only to find that there is no connection, and gives the owner a warning <br> 5. The owner acknowledges the warning <br> 6. The system locally caches the information and will sync the information when a connection is returned |
+| **Exceptions** | 6. System is unable to push changes <br> 6.1 Owner is notified and the items are continued to be stored locally. | 
 | **Includes**| AddItem |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -469,8 +469,8 @@
 | **Trigger** | Borrower (Owner) wishes to make a trade |
 | **PreCondition** | The Borrower (Owner) is aware of the trade they would like to make and is unable to connect to the system |
 | **PostCondition**| The Borrower (Owner) is able to present a trade to their friend which will be sent to the system when a connection is restored. |
-| **Flow** | 1. Borrower (Owner) indicates they have found a trade they would like to make. <br> 2. System accepts information from the user and attempts to connect to the server. Upon failure, system notifies user. <br> 3. The Borrower (Owner) acknowledges error <br> 4. System caches the trade request and sends it to friend when connection is restored.  |
-| **Exceptions** | 6. System is unable to push changes <br> 6.1 User is notified and the trades are continued to be stored locally, pending deletion or re-attempt of syncing | 
+| **Flow** | 1. Borrower (Owner) indicates they have found a trade they would like to make. <br> 2. System accepts information from the owner and attempts to connect to the server. Upon failure, system notifies owner. <br> 3. The Borrower (Owner) acknowledges error <br> 4. System caches the trade request and sends it to friend when connection is restored.  |
+| **Exceptions** | 6. System is unable to push changes <br> 6.1 Owner is notified and the trades are continued to be stored locally, pending deletion or re-attempt of syncing | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -524,4 +524,5 @@
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+
 
