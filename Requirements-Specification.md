@@ -1,17 +1,3 @@
-#### User Story 1: 
-##### Use Case 1:  
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** |  |
-| **Goal** |  |
-| **Input** | |
-| **Flow** |  |
-| **Exceptions** | | 
-| **Output** |  |
-| **Related Artifacts** |  |
-##### Test Cases
-#Inventory
-
 #### US01.01.01: As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.
 ##### Use Case 1:  Manage Inventory
 |  Category | Description |   
@@ -21,12 +7,7 @@
 | **Trigger** | Owner decides to manage items contained in their inventory |
 | **PreCondition** | Owner knows name, quantity, quality, category, shareable status, and comments for an item |
 | **PostCondition**| On remove, item is deleted. On edit, item status is changed. On add, item is contained in inventory. |
-| **Flow** | 1a.
-
-1b.
-
-1c.
-
+| **Flow** |
  |
 | **Exceptions** | If there are no items in inventory | 
 | **Includes**| Browse Inventory |
