@@ -59,7 +59,7 @@
 | **Trigger** | Owner does not want to openly list an item for trade |
 | **PreCondition** | Has an item to hide |
 | **PostCondition**| Owner has an item hidden from others, but still tradeable |
-| **Flow** | 1. User navigates inventory list <br.> 2. User selects item to hide <br> 3. System sets item to hidden |
+| **Flow** | 1. User navigates inventory list <br> 2. User selects item to hide <br> 3. System sets item to hidden |
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
