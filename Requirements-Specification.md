@@ -1,3 +1,21 @@
+#### US01.01.01:
+##### Use Case 1:  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** |  |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+#Inventory
+
 #### US01.01.01: As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.
 ##### Use Case 1:  Manage Inventory
 |  Category | Description |   
@@ -7,33 +25,31 @@
 | **Trigger** | Owner decides to manage items contained in their inventory |
 | **PreCondition** | Owner knows name, quantity, quality, category, shareable status, and comments for an item |
 | **PostCondition**| On remove, item is deleted. On edit, item status is changed. On add, item is contained in inventory. |
-| **Flow** |
- |
+| **Flow** | |
 | **Exceptions** | If there are no items in inventory | 
 | **Includes**| Browse Inventory |
 | **Extends** | |
 | **Related Artifacts** | //Link to storyboard |
 ##### Test Cases
 
-
-#### : US01.02.01: As an owner, I want to view my inventory and its details. 
+####  US01.02.01: As an owner, I want to view my inventory and its details. 
 ##### Use Case 2:  Browse Inventory
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
 | **Goal** | View a list of inventory |
-| **Trigger** | |
+| **Trigger** |  Owner wants to see what items they have, and details about them|
 | **PreCondition** | Owner needs to have items in their inventory |
 | **PostCondition**| On success, inventory displayed for user to see details of their belongings |
 | **Flow** | 1. User Opens app <br> 2. User requests information from system <br> 3. System requests information from external database <br> 4. System displays inventory contents|
 | **Exceptions** | 4.1 If user has an empty inventory, nothing is displayed | 
-| **Includes**| |
+| **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
 
 
-####:US01.03.01: As an owner, I want to view each of my inventory items.
+####US01.03.01: As an owner, I want to view each of my inventory items.
 ##### Use Case 3:  See Item
 |  Category | Description |   
 |---|---|  
@@ -43,7 +59,7 @@
 | **PreCondition** | Owner holds an item in their inventory and is aware of which item they would like to view |
 | **PostCondition**| System displays attributes of item. |
 | **Flow** | 1. Owner selects item from inventory <br> 2. System gets information from database <br> 3. System displays information about the item | 
-| **Exceptions** | 3.1 Database fails to fetch item, item is not displayed | 
+| **Exceptions** | 2.1 Database fails to fetch item <br> 2.2 item is not displayed | 
 | **Includes**| |
 | **Extends** | Browse Inventory |
 | **Related Artifacts** |  |
@@ -54,12 +70,12 @@
 ##### Use Case 4:  Item Sharing
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |  |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |  |
+| **Participating Actors** | Owner |
+| **Goal** | Owner can hide items from borrowers, but use them to trade |
+| **Trigger** | Owner does not want to openly list an item for trade |
+| **PreCondition** | Has an item to hide|
+| **PostCondition**| Owner has an item hidden from others, but still tradeable |
+| **Flow** | 1. User navigates inventory list <br.> 2. User selects item to hide <br> 3. System sets item to hidden |
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | |
@@ -71,29 +87,29 @@
 ##### Use Case 5: Modify Items  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |  |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |  |
-| **Exceptions** | | 
+| **Participating Actors** | Owner  |
+| **Goal** | Change details about inventory items |
+| **Trigger** | Owner wants to edit item information |
+| **PreCondition** | Owner has at least one item |
+| **PostCondition**| Item description and details are updated |
+| **Flow** | 1. User selects an item to update <br> 2. System prompts user to edit existing information <br> 3. User inputs new information <br> 4. System updates and displays new info |
+| **Exceptions** | 2.1 User cancels modification <br> 2.2 System closes prompt and does not edit data <br> 4.1 System fails to save new data <br> 4.2 System restores previous data | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
 
 #### US01.05.01: As an owner, I want to delete inventory items.
-##### Use Case 6:  
+##### Use Case 6:  Delete Item
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** |  |
-| **Goal** |  |
-| **Trigger** | |
-| **PreCondition** | |
-| **PostCondition**| |
-| **Flow** |  |
-| **Exceptions** | | 
+| **Participating Actors** | Owner |
+| **Goal** | Remove item from inventory list |
+| **Trigger** | Owner chooses delete option of item |
+| **PreCondition** | Owner has an item and has selected the item |
+| **PostCondition**| On success, item is removed |
+| **Flow** | 1. Owner chooses delete option <br> 2. System asks Owner to confirm <br> 3. Owner confirms or cancels <br> 4. System deletes item |
+| **Exceptions** | 4.1 System fails to delete item <br> 4.2 Owner is notified | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
@@ -108,7 +124,7 @@
 | **Trigger** | User attempts to add new item to inventory, and is asked by system to provide category |
 | **PreCondition** | Know enough about the item to choose appropriate category  |
 | **PostCondition**| System displays categories of item, and adds item to category in database |
-| **Flow** |  |
+| **Flow** |  1. Owner opts to add a new item <br> 2. System asks for item details <br> 3. User inputs details and selects category <br> 4. System saves and displays item |
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | Add |
@@ -119,15 +135,15 @@
 ##### Use Case 8:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | User |
-| **Goal** | User completes desired action with minimal action |
-| **Trigger** | User desires to utilize the app to trade items |
-| **PreCondition** | User is aware of the app and has knowledge of what they want to accomplish |
-| **PostCondition**|  |
-| **Flow** |  |
-| **Exceptions** | | 
-| **Includes**| |
-| **Extends** | |
+| **Participating Actors** | Owner |
+| **Goal** | Owner completes desired action with minimal action |
+| **Trigger** | Owner chooses to add a new item |
+| **PreCondition** | Owner is aware of the app and has knowledge of what they want to accomplish |
+| **PostCondition**| Owner adds an item with minimal navigation |
+| **Flow** | 1. User selects to add an item <br> 2. System prompts Owner for information <br> 3. Owner enters information <br> 4. System saves item |
+| **Exceptions** | 4.1 System fails to save item <br> 4.2 System notifies user <br> 4.3 User dismisses notification <br> 4.4 Nothing is saved | 
+| **Includes**| Modify Items |
+| **Extends** |  |
 | **Related Artifacts** |  |
 ##### Test Cases
 
@@ -139,7 +155,103 @@
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
-| **Goal** | Owner will have a user name, and can find others profile |
+| **Goal** | Owner will have a user name, and can find others |
+| **Trigger** | Owner chooses to search for friends option |
+| **PreCondition** | Owner knows the username |
+| **PostCondition**| On success, you will track that person |
+| **Flow** | 1. Owner chooses to search for users <br> 2. System prompts Owner for username <br> 3. Owner enters a username <br> 4. System displays list of users with matching user names <br> 5. Owner selects a user <br> 6. System displays user information |
+| **Exceptions** | 4.1 No matches to that username <br> 4.2 System displays no users | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+#### US02.02.01: As an owner, I want to add friends
+##### Use Case 10:  Add Friend
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner, User |
+| **Goal** | Add friends to friend list |
+| **Trigger** | Owner searches for user and clicks to add them |
+| **PreCondition** | Owner has to have knowledge of a partial username  |
+| **PostCondition**| Owner creates a friend request |
+| **Flow** | 1. Owner searches for user <br> 2. System displays matching users in a list <br> 3. Owner selects a user <br> 4. System displays user profile <br> 5. Owner clicks add friend <br> 6. System asks Owner to confirm <br> 7. Owner chooses to confirm <br> 8. System sends friend request |
+| **Exceptions** | 8.1 If there is a pre-existing request from said friend, the Owner and other User become mutually friends | 
+| **Includes**| |
+| **Extends** | Find User |
+| **Related Artifacts** | Friend |
+##### Test Cases
+
+#### US02.03.01: As an owner, I want to remove friends
+##### Use Case 11: Remove Friend  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner |
+| **Goal** | Remove friends from friend list |
+| **Trigger** | Owner chooses remove friend option from friend list|
+| **PreCondition** | Owner has at least one friend |
+| **PostCondition**| Owner is is no longer friends with the user |
+| **Flow** | 1. Owner selects friend <br> 2. System displays friend <br> 3. Owner clicks to remove friend <br> 4. System asks Owner to confirm <br> 5. System removes user from Owners friend list |
+| **Exceptions** | 5.1. Friend no longer exists <br> 5.2. System notifies Owner| 
+| **Includes**|  |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+#### US02.04.01: As an owner or borrower, I will have a profile where by my contact information and city are recorded.
+##### Use Case 12: User Profile 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner |
+| **Goal** | Owner has a profile to keep contact information |
+| **Trigger** | Owner signs up for the app |
+| **PreCondition** | Owner has an account (account and profile are a one to one relationship |
+| **PostCondition**| Owner has a profile including contact information |
+| **Flow** | 1. Owner chooses to sign up for app <br> 2. System displays sign up page <br> 3. Owner enters contact information and location <br> 4. System asks Owner to confirm <br> 5. System creates user an account including profile |
+| **Exceptions** | 3.1 Owner enters invalid information or skips required field <br> 3.2 System asks user to re-enter invalid or missing info| 
+| **Includes**| |
+| **Extends** |  |
+| **Related Artifacts** |  |
+##### Test Cases
+
+#### US02.05.01: As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
+##### Use Case 13: View Profiles  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner |
+| **Goal** | View profile of other users |
+| **Trigger** | Owner selects a user to view profile |
+| **PreCondition** | Owner knows the user name or has the user added |
+| **PostCondition**| System presents owner with the users profile|
+| **Flow** | 1. Owner searches users or selects friend <br> 2. System presents list of users <br> 3. Owner selects user <br> 4. System displays profile |
+| **Exceptions** | 1.1 No users match the search <br> 1.2 System displays no users to choose from | 
+| **Includes**| Find User, User Profile|
+| **Extends** | User Profile  |
+| **Related Artifacts** |  |
+##### Test Cases
+#Browse Search Inventories of Friends
+#### US03.01.01: As an borrower, I want to search the inventories of my friends.
+##### Use Case 4:  Search Friends Inventory
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Borrower|
+| **Goal** | Borrower can see the inventories of all their friends |
+| **Trigger** | Borrower selects friend |
+| **PreCondition** | Borrower has one or more friends and an account |
+| **PostCondition**| Borrower finds all relevant objects from friends’ inventories, or finds no instances |
+| **Flow** | 1. Borrower selects search function <br> 2. System prompts borrower with search bar <br> 3. Borrower inputs friend name or item to search for <br> 4. System displays possible items in a list|
+| **Exceptions** | 4.1 No matches for search <br> 4.2 System displays nothing | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+####US03.01.02:As an borrower, I want to search/browse the inventories of my friends by category.
+##### Use Case 1:  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |  |
 | **Trigger** | |
 | **PreCondition** | |
 | **PostCondition**| |
@@ -150,31 +262,15 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-#### US02.02.01: As an owner, I want to add friends
-##### Use Case 10:  Add Friend
+####US03.01.03: As an borrower, I want to search/browse the inventories of my friends by textual query.
+##### Use Case 1:  
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Owner, Friend |
-| **Goal** | Add friends to friend list |
-| **Trigger** | Owner wants to have people to trade with |
-| **PreCondition** | Owner has to have knowledge of username  |
-| **PostCondition**| Owner creates a friend request |
-| **Flow** |  |
-| **Exceptions** | If there is a pre-existing request from said friend, the Owner and other User become mutually friends | 
-| **Includes**| |
-| **Extends** | |
-| **Related Artifacts** |  |
-##### Test Cases
-
-#### US02.03.01: As an owner, I want to remove friends
-##### Use Case 11: Remove Friend  
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** | Owner |
-| **Goal** | Remove friends from friend list |
-| **Trigger** | Owner no longer wants to trade with friend, or friend is inactive |
-| **PreCondition** | Owner has at least a friend |
-| **PostCondition**| Owner is is no longer friends with the user |
+| **Participating Actors** |  |
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
 | **Flow** |  |
 | **Exceptions** | | 
 | **Includes**| |
@@ -182,24 +278,8 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-#### US02.04.01: As an owner or borrower, I will have a profile where by my contact information and city are recorded.
-##### Use Case 12: User Profile 
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** | Owner |
-| **Goal** | Owner has a location to keep contact location |
-| **Trigger** | Owner wants a location to store their contact info and city |
-| **PreCondition** | Owner has an account (account and profile are a one to one relationship |
-| **PostCondition**|  |
-| **Flow** |  |
-| **Exceptions** | | 
-| **Includes**| |
-| **Extends** | |
-| **Related Artifacts** |  |
-##### Test Cases
-
-#### US02.05.01: As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
-##### Use Case 13: View Profiles  
+####US03.02.01: As an owner, any of my publicly shared items will be browseable / searchable by my friends.
+##### Use Case 1:  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** |  |
@@ -215,28 +295,232 @@
 ##### Test Cases
 
 
-#### US03.01.01: As an borrower, I want to search the inventories of my friends.
-##### Use Case 1:  Search Friends Inventory
+#Trade with Friends
+####US03.01.01: As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
+##### Use Case 1: TradeWithFriend
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Borrower, Friend |
+| **Goal** | Borrower offers friend a deal to borrow one of the items they have in their inventory |
+| **Trigger** | Borrower offers a trade to their friend for an item they are interested in. |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** |  |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+####US03.02.01: As an owner, when a borrower offers a trade I will be notified of the trade.
+##### Use Case 1:  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner, Borrower |
+| **Goal** | Owner will know if they are offered a trade |
+| **Trigger** | Trade offer occurs for something in the owner’s inventory |
+| **PreCondition** | The Owner has things in their inventory of use or interest to the Borrower |
+| **PostCondition**| The Owner is aware that an offer has been made for an item in their inventory |
+| **Flow** | 1. Borrower makes an offer to the Owner for an item in their inventory <br> 2. System acknowledges the offer and notifies the Owner of the presence of the trade  |
+| **Exceptions** | | 
+| **Includes**| TradeWithFriend |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+####US03.03.01: As an owner, I can accept or decline a trade.
+##### Use Case 1:  RespondToTrade
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner |
+| **Goal** | Owner will make their intentions about continuing with a trade clear |
+| **Trigger** | Owner indicates agreement or disagreement with trade offer |
+| **PreCondition** | Owner is aware of how they feel about a trade offer |
+| **PostCondition**| Offer is accepted or declined and the result is made clear |
+| **Flow** | 1. System presents trade offer to the user <br> 2. User makes decision on whether or not to accept the trade offer and indicates their decision <br> 3. The system acknowledges the decision and notifies all parties.  |
+| **Exceptions** | | 
+| **Includes**| TradeWithFriend |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+####US03.04.01: As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
+##### Use Case 1:  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner, Friend |
+| **Goal** | Owner wants to counter-offer a trade proposed by their Friend  |
+| **Trigger** | Owner indicates they would like to send a trade back in response to a declined trade from a friend |
+| **PreCondition** | Owner is unhappy with the initial trade terms, but feels it could be made to work |
+| **PostCondition**| A counter-offer is sent to a Friend.  |
+| **Flow** | 1. Owner declines an offer sent by a friend. <br> 2. System acknowledges declination and asks if owner would like to make a counter-trade <br> 3. Owner agrees <br> 4. System prompts for terms of new trade <br> 5. Owner enters terms of new trade <br> 6. System sends notification to the Friend and logs the trade|
+| **Exceptions** | | 
+| **Includes**| TradeWithFriend |
+| **Extends** | RespondToTrade |
+| **Related Artifacts** |  |
+##### Test Cases
+
+#####US03.05.01: As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
+##### Use Case 1: EditTrade
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** | Edit a trade that is in progress of being proposed |
+| **Trigger** | User indicates they would like to edit information before final proposal |
+| **PreCondition** | User is unhappy with something in the trade and would like to change information |
+| **PostCondition**| Trade’s information is changed to better suit the user’s desires |
+| **Flow** | 1. While composing trade, user indicates that they desire to change some of the information in the trade <br> 2. The system prompts them to edit the information for the trade <br> 3. The user enters (changes) the information that they would like to edit <br> 4. The system saves the information to the trade’s file.  |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | TradeWithFriend |
+| **Related Artifacts** |  |
+##### Test Cases
+
+####US03.06.01: As a borrower, when composing a trade or counter-trade I can delete the trade
+##### Use Case 1: DeleteTrade
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Borrower |
-| **Goal** | Borrower can write queries on friends’ inventories |
-| **Trigger** | Borrower wants to find object in friends’ inventories |
-| **PreCondition** | Borrower has one or more friends and an account |
-| **PostCondition**| Borrower finds all relevant objects from friends’ inventories, or finds no instances |
+| **Goal** | Delete a trade that is being proposed |
+| **Trigger** | A borrower indicates they would like to delete a proposed trade |
+| **PreCondition** | Borrower is aware of the fact that they would like to cancel it |
+| **PostCondition**| The trade is cancelled |
+| **Flow** | 1. User indicates they would like to cancel a pending trade they are entering information into <br> 2. System acknowledges delete and asks for confirmation <br> 3. User confirms <br> 4. The trade is deleted from the system.  |
+| **Exceptions** | | 
+| **Includes**| TradeWithFriend |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+#####US03.07.01: As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
+##### Use Case 1: EmailParties
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner, Friend |
+| **Goal** | Owner and Friend are both notified of a successful trade by email |
+| **Trigger** | An Owner accepts a trade |
+| **PreCondition** | Owner desires to accept a trade that is offered to them |
+| **PostCondition**| Owner and Friend are notified of success and the instructions of how to continue |
+| **Flow** | 1. Owner accepts trade that is offered to them <br> 2. System acknowledges acceptance of trade and prompts user for additional instructions <br> 3. User enters information about how to complete the trade <br> 4. The system sends an email with this information to the Owner and to the Friend. |
+| **Exceptions** | | 
+| **Includes**| TradeWithFriend |
+| **Extends** | RespondToTrade |
+| **Related Artifacts** |  |
+##### Test Cases
+
+####US03.08.01: As an owner or borrower, I can browse all past and current trades involving me.
+##### Use Case 1:  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
 | **Flow** |  |
-| **Exceptions** | Borrower does not have an account or a friend | 
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+####US03.09.01: As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
+##### Use Case 1:  SeeTrades
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** | User is able to view all trades that involve them |
+| **Trigger** | User indicates they would like to view a list of the trades that involve them |
+| **PreCondition** | User has trades that they are involved in |
+| **PostCondition**| User is able to view a list of the trades they are involved in |
+| **Flow** | 1. User indicates to system that they would like to view a list of the trades they are involved in <br> 2. System fetches and displays all trades that the user was involved in, divided by category of trade |
+| **Exceptions** |2. The user has not been involved in any trades <br> 2.1 The system presents a user with an error and exits | 
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
 
 
+#Photographs of Items
+#####US06.01.01: As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.
+##### Use Case 1: AddPhoto
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner |
+| **Goal** | A photo describing the item that is available is added to its file |
+| **Trigger** | User indicates they would like to add a photo to an item |
+| **PreCondition** | User knows which item they would like to add a photo to and has a photo or the ability to take a photo |
+| **PostCondition**| The item has a photo added to it |
+| **Flow** | 1. User indicates they would like to add a photo to an item <br> 2. System prompts the user to take or upload a photo <br> 3. User chooses or takes a photo for the item <br> 4. System saves photo to the item’s file |
+| **Exceptions** |4. Image is too large <br> 4.1 The system throws an error to the user <br> 4.2 The user responds to the error <br> 4.3 System exits method | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
 
+####US06.02.01: As an owner, I want to view any attached photograph for an item.
+##### Use Case 1: ViewPhoto
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner |
+| **Goal** | Owner is able to view photos of an item |
+| **Trigger** | Owner indicates they would like to view photos of an item |
+| **PreCondition** | Owner is aware of which item they would like to view photos for |
+| **PostCondition**| Owner is able to view pictures that are displayed |
+| **Flow** | 1. Owner selects item for which they would like to view photos <br> 2. System fetches and displays all photos for an item |
+| **Exceptions** | 2. No photos exist <br> 2.1 System generates an error for the user | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
 
+####US06.03.01: As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.
+##### Use Case 1: DeletePhoto
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner |
+| **Goal** | Delete image from item |
+| **Trigger** | User indicates they would like to delete an image |
+| **PreCondition** | User is unhappy with an image and is aware of which image to delete |
+| **PostCondition**| The picture is no longer available on the item |
+| **Flow** | 1. Owner indicates they would like to remove an image from an item <br> 2. The system asks for confirmation <br> 3. The Owner confirms their intent <br> 4. The system removes the photo and leaves the option for a new photo to be re-added  |
+| **Exceptions** | 3. The user does not confirm their intent <br> 3.1 The system takes no action | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
 
+####US06.04.01: As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
+##### Use Case 1: RestrictImageSize
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | System Admin |
+| **Goal** | Images are restricted in size to conserve system space |
+| **Trigger** | The system admin indicates they would like to specify a system constraint |
+| **PreCondition** | The system admin is aware of the constraint they would like to place on the system |
+| **PostCondition**| the system’s image files will be restricted to 65536 Bytes |
+| **Flow** | 1. System Admin indicates they would like to restrict image size <br> 2. System prompts System Admin to enter value of byte size for photographs <br> 3. System Admin enters 65536 <br> 4. System logs value and begins to constrain image sizes to this size.  |
+| **Exceptions** |  | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
 
-
+####US06.05.01: As a borrower, I want to enable or disable photograph downloads.
+##### Use Case 1:  
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** |  |
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** |  |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
 
 
 #Offline Behaviour
@@ -322,3 +606,4 @@
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+
