@@ -325,3 +325,19 @@
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+
+####US10.02.01: As a user, I should be to edit my profile.
+##### Use Case 1: EditProfile
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User  |
+| **Goal** | User changes information to make the information they provide to the public more accurate |
+| **Trigger** | User wants to change information about themselves  |
+| **PreCondition** | User is aware of information that should be changed and of the new values of the changed information |
+| **PostCondition**| The user’s profile is changed to reflect the new information |
+| **Flow** | 1. User indicates they would like to change information <br> 2. System presents current values of information in profile <br> 3. User presents system with edited values for the information <br> 4. System saves edited information and presents new values of information |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
