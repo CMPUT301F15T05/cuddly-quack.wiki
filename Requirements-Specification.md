@@ -249,3 +249,79 @@
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+
+
+
+
+
+
+
+
+
+#Offline Behaviour
+####US09.01.01: As an owner, I want to make inventory items while offline, and push application and expense information online once I get connectivity.
+##### Use Case 1: AddItemOffline
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner |
+| **Goal** | Make changes in inventory without connection |
+| **Trigger** | The user indicates they would like to add an inventory item |
+| **PreCondition** | The user is aware of the item they would like to add, and the information about the item they will need to add.|
+| **PostCondition**| The item is added or edited locally and is synced to the server when a connection is available |
+| **Flow** | 1. User indicates they would like to add an item to their inventory. <br> 2. The system prompts the user for information about the item <br> 3. The user enters all information that they have about the item <br> 4. The system attempts to sync the data to the server, only to find that there is no connection, and gives the user a warning <br> 5. The owner acknowledges the warning <br> 6. The system locally caches the information and will sync the information when a connection is returned |
+| **Exceptions** | | 
+| **Includes**| AddItem |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+####US09.02.01: As a borrower, I want to make trades while offline, and push application and expense information online once I get connectivity.
+##### Use Case 1: MakeTradesOffline
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Borrower (Owner), Friend |
+| **Goal** | Borrower (Owner) wants to make a trade with a friend while they do not have connectivity |
+| **Trigger** | Borrower (Owner) wishes to make a trade |
+| **PreCondition** | The Borrower (Owner) is aware of the trade they would like to make and is unable to connect to the system |
+| **PostCondition**| The Borrower (Owner) is able to present a trade to their friend which will be sent to the system when a connection is restored. |
+| **Flow** | 1. Borrower (Owner) indicates they have found a trade they would like to make. <br> 2. System accepts information from the user and attempts to connect to the server. Upon failure, system notifies user. <br> 3. The Borrower (Owner) acknowledges error <br> 4. System caches the trade request and sends it to friend when connection is restored.  |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+#####US09.03.01: As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
+##### Use Case 1: BrowseFriendsOffline
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Borrower (Owner) |
+| **Goal** | Look at items that a friend has without a connection to the internet |
+| **Trigger** | Borrower (Owner) loses connectivity but still wishes to use the app |
+| **PreCondition** | Borrower (owner) wishes to look at the inventory of a friend they have browsed previously, and has lost connection to internet. |
+| **PostCondition**| Borrower (owner) is able to see an inventory of a friend without connection to the internet |
+| **Flow** | 1. Borrower (Owner)  indicates they would like to view the inventory of a friend <br> 2. The system attempts to access the information online and discovers it does not have connectivity <br> 3. The system presents information about the friend’s inventory that it has cached in its system. |
+| **Exceptions** | 2. Borrower (Owner) has not viewed friend’s inventory previously <br> 2.1. System presents an error message indicating information delivery is not possible. | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+
+
+#Configuration
+####US10.01.01: As a user, I should be to specify if I download images or not.
+##### Use Case 1: DownloadImagePreference
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** | User indicates to system their preference of viewing images |
+| **Trigger** | User either wants to see images, or does not want to see images of the items |
+| **PreCondition** | The user is aware of whether or not they would like to view images |
+| **PostCondition**| The system displays or does not display images based on user preference |
+| **Flow** | 1. User indicates that they would like to change their preference for images <br> 2. System presents options that it can perform regarding images <br> 3. User selects the option that they would prefer <br> 4. System responds to preference by either downloading images, or choosing not to download images. |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
