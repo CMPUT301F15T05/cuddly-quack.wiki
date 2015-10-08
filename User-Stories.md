@@ -1,4 +1,4 @@
-Inventory
+##Inventory
 
 US01.01.01
 
@@ -28,7 +28,7 @@ As an owner, I want the category for an item to be one of 10 relevant categories
 US01.07.01
 As an owner, I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.
 
-Friends
+##Friends
 
 US02.01.01
 
@@ -50,7 +50,8 @@ US02.05.01
 
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
 
-Browse Search Inventories of Friends
+
+##Browse & Search Inventories of Friends
 
 US03.01.01
 
@@ -68,7 +69,7 @@ US03.02.01
 
 As an owner, any of my publicly shared items will be browseable / searchable by my friends.
 
-Trade with Friends
+##Trade with Friends
 
 US04.01.01
 
@@ -108,7 +109,7 @@ As an owner or borrower, I can browse all past and current trades involving me a
 
 
 
-Photographs of Items
+##Photographs of Items
 
 US06.01.01
 As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.
@@ -127,7 +128,7 @@ As a borrower, if photo downloads are disabled, I want the option of manually ch
 
 
 
-Offline Behaviour
+##Offline Behaviour
 
 US09.01.01
 As an owner, I want to make inventory items while offline, and push changes once I get connectivity.
@@ -140,7 +141,7 @@ As a borrower, I should be able to browse the inventories of friends that I prev
 
 
 
-Configuration
+##Configuration
 
 US10.01.01
 As a user, I should be able to specify if I download images or not.
