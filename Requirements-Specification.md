@@ -33,7 +33,7 @@
 ##### Test Cases
 
 
-####US01.03.01: As an owner, I want to view each of my inventory items.
+#### US01.03.01: As an owner, I want to view each of my inventory items.
 ##### Use Case 3:  View Item
 |  Category | Description |   
 |---|---|  
@@ -197,8 +197,9 @@
 | **Extends** | User Profile  |
 | **Related Artifacts** |  |
 ##### Test Cases
+
 #Browse & Search Inventories of Friends
-####US03.01.01: As a borrower, I want to search the inventories of my friends. | US03.01.03: As an borrower, I want to search/browse the inventories of my friends by textual query. | US03.01.02: As an borrower, I want to search/browse the inventories of my friends by category.
+#### US03.01.01: As a borrower, I want to search the inventories of my friends. | US03.01.03: As an borrower, I want to search/browse the inventories of my friends by textual query. | US03.01.02: As an borrower, I want to search/browse the inventories of my friends by category.
 ##### Use Case 13: Search Friends Inventory
 |  Category | Description |   
 |---|---|  
@@ -214,7 +215,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US03.02.01: As an owner, any of my publicly shared items will be browseable / searchable by my friends.
+#### US03.02.01: As an owner, any of my publicly shared items will be browseable / searchable by my friends.
 ##### Use Case 14:  Make Items Visible
 |  Category | Description |   
 |---|---|  
@@ -232,7 +233,7 @@
 
 
 #Trade with Friends
-####US04.01.01: As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
+#### US04.01.01: As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
 ##### Use Case 15: Trade With Friend
 |  Category | Description |   
 |---|---|  
@@ -248,7 +249,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US04.02.01: As an owner, when a borrower offers a trade I will be notified of the trade.
+#### US04.02.01: As an owner, when a borrower offers a trade I will be notified of the trade.
 ##### Use Case 16:  Notify
 |  Category | Description |   
 |---|---|  
@@ -264,7 +265,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US04.03.01: As an owner, I can accept or decline a trade.
+#### US04.03.01: As an owner, I can accept or decline a trade.
 ##### Use Case 17:  Respond To Trade
 |  Category | Description |   
 |---|---|  
@@ -280,7 +281,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US04.04.01: As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
+#### US04.04.01: As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
 ##### Use Case 18:  Counter A Trade
 |  Category | Description |   
 |---|---|  
@@ -312,7 +313,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US04.06.01: As a borrower, when composing a trade or counter-trade I can delete the trade
+#### US04.06.01: As a borrower, when composing a trade or counter-trade I can delete the trade
 ##### Use Case 20: Delete Trade
 |  Category | Description |   
 |---|---|  
@@ -328,7 +329,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-#####US04.07.01: As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
+#### US04.07.01: As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 ##### Use Case 21: Email Parties
 |  Category | Description |   
 |---|---|  
@@ -345,7 +346,7 @@
 ##### Test Cases
 
 
-####US04.08.01: As an owner or borrower, I can browse all past and current trades involving me | US04.09.01: As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
+#### US04.08.01: As an owner or borrower, I can browse all past and current trades involving me | US04.09.01: As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 ##### Use Case 22:  See Trades
 |  Category | Description |   
 |---|---|  
@@ -363,7 +364,8 @@
 
 
 #Photographs of Items
-#####US06.01.01: As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.
+
+#### US06.01.01: As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.
 ##### Use Case 23: Add Photo
 |  Category | Description |   
 |---|---|  
@@ -379,7 +381,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US06.02.01: As an owner, I want to view any attached photograph for an item.
+#### US06.02.01: As an owner, I want to view any attached photograph for an item.
 ##### Use Case 24: View Photo
 |  Category | Description |   
 |---|---|  
@@ -395,7 +397,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US06.03.01: As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.
+#### US06.03.01: As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.
 ##### Use Case 25: Delete Photo
 |  Category | Description |   
 |---|---|  
@@ -411,7 +413,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US06.04.01: As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
+#### US06.04.01: As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
 ##### Use Case 26: Restrict Image Size
 |  Category | Description |   
 |---|---|  
@@ -427,7 +429,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US06.05.01: As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.
+#### US06.05.01: As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.
 ##### Use Case 27: Download Photo  
 |  Category | Description |   
 |---|---|  
@@ -444,7 +446,7 @@
 ##### Test Cases
 
 #Offline Behaviour
-####US09.01.01: As an owner, I want to make inventory items while offline, and push changes once I get connectivity.
+#### US09.01.01: As an owner, I want to make inventory items while offline, and push changes once I get connectivity.
 ##### Use Case 28: Add Item Offline
 |  Category | Description |   
 |---|---|  
@@ -476,7 +478,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-#####US09.03.01: As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
+#### US09.03.01: As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
 ##### Use Case 30: Browse Friends Offline
 |  Category | Description |   
 |---|---|  
@@ -493,7 +495,7 @@
 ##### Test Cases
 
 #Configuration
-####US10.01.01: As a user, I should be to specify if I download images or not.
+#### US10.01.01: As a user, I should be to specify if I download images or not.
 ##### Use Case 31: Download Image Preference
 |  Category | Description |   
 |---|---|  
@@ -509,7 +511,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US10.02.01: As a user, I should be to edit my profile.
+#### US10.02.01: As a user, I should be to edit my profile.
 ##### Use Case 32: Edit Profile
 |  Category | Description |   
 |---|---|  
