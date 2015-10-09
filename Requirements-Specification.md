@@ -101,7 +101,7 @@
 
 
 #### US01.07.01: As an owner, I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.
-##### Use Case 7:  
+##### Use Case 7:  Minimum Navigation
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
