@@ -143,7 +143,7 @@
 | **Trigger** | Owner searches for user and clicks to add them |
 | **PreCondition** | Owner has to have knowledge of a partial username  |
 | **PostCondition**| Owner creates a friend request |
-| **Flow** | 1. Owner searches for user <br> 2. System displays matching users in a list <br> 3. Owner selects a user <br> 4. System displays user profile <br> 5. Owner clicks add friend <br> 6. System asks Owner to confirm <br> 7. Owner chooses to confirm <br> 8. System sends friend request |
+| **Flow** | 1. Owner searches for user <br> 2. System displays matching users in a list <br> 3. Owner selects a user <br> 4. System displays user profile <br> 5. Owner clicks add friend <br> 6. System sends friend request |
 | **Exceptions** | 8.1 If there is a pre-existing request from said friend, the Owner and other User become mutually friends | 
 | **Includes**| |
 | **Extends** | Find User |
