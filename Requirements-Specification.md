@@ -522,7 +522,7 @@
 | **PostCondition**| The user’s profile is changed to reflect the new information |
 | **Flow** | 1. User indicates they would like to change information <br> 2. System presents current values of information in profile <br> 3. User presents system with edited values for the information <br> 4. System saves edited information and presents new values of information |
 | **Exceptions** | 4. System cannot save <br> 4.1 System displays error message and nothing is saved | 
-| **Includes**| |
+| **Includes**| User Profile |
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
