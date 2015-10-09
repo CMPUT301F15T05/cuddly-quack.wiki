@@ -290,7 +290,7 @@
 | **Trigger** | Owner indicates they would like to send a trade back in response to a declined trade from a friend |
 | **PreCondition** | Owner is unhappy with the initial trade terms, but feels it could be made to work |
 | **PostCondition**| A counter-offer is sent to a Friend.  |
-| **Flow** | 1. Owner declines an offer sent by a friend. <br> 2. System acknowledges declination and asks if owner would like to make a counter-trade <br> 3. Owner agrees <br> 4. System prompts for terms of new trade <br> 5. Owner enters terms of new trade <br> 6. System sends notification to the Friend and logs the trade|
+| **Flow** | 1. Owner declines an offer sent by a friend. <br> 2. System acknowledges declination and  initializes counter trade with items from previous trade instance <br> 3. Owner edits counter trade offer <br> 4. System sends notification to the Friend and logs the trade|
 | **Exceptions** | | 
 | **Includes**| Trade With Friend |
 | **Extends** | Respond To Trade |
@@ -306,7 +306,7 @@
 | **Trigger** | User indicates they would like to edit information before final proposal |
 | **PreCondition** | User is unhappy with something in the trade and would like to change information |
 | **PostCondition**| Trade’s information is changed to better suit the user’s desires |
-| **Flow** | 1. While composing trade, user indicates that they desire to change some of the information in the trade <br> 2. The system prompts them to edit the information for the trade <br> 3. The user enters (changes) the information that they would like to edit <br> 4. The system saves the information to the trade’s file.  |
+| **Flow** | 1. While composing trade, user indicates that they desire to change some of the information in the trade <br> 2. The system prompts them to edit the information for the trade <br> 3. The user enters (changes) the information that they would like to edit <br> 4. The system saves the information to the trade’s instance |
 | **Exceptions** | | 
 | **Includes**| |
 | **Extends** | Trade With Friend |
