@@ -296,7 +296,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-#####US04.05.01: As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
+#### US04.05.01: As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
 ##### Use Case 19: Edit Trade
 |  Category | Description |   
 |---|---|  
