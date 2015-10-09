@@ -1,1 +1,2 @@
-Gantt-style chart goes here
+# Release Planning - Overall Breakdown
+![](http://i.imgur.com/BEHZE6g.jpg)
