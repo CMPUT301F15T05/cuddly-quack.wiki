@@ -511,7 +511,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-#### US10.02.01: As a user, I should be to edit my profile.
+#### US10.02.01: As a user, I should be able to edit my profile.
 ##### Use Case 32: Edit Profile
 |  Category | Description |   
 |---|---|  
