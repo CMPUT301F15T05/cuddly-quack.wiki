@@ -2,6 +2,6 @@
 
 Open images in new tab or look in 'cuddly-quack/Documentation' for high quality version.
 
-![](https://raw.githubusercontent.com/CMPUT301F15T05/cuddly-quack/master/Documentation/MainScreenDescriptionsOct17.png)
+![](https://raw.githubusercontent.com/CMPUT301F15T05/cuddly-quack/master/Documentation/MainScreenDescriptions.png)
 
-![](https://raw.githubusercontent.com/CMPUT301F15T05/cuddly-quack/master/Documentation/SwapMyRideStoryboardOct17.png)
+![](https://raw.githubusercontent.com/CMPUT301F15T05/cuddly-quack/master/Documentation/SwapMyRideStoryboard.png)
