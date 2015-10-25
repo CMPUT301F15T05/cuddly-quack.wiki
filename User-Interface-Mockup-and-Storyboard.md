@@ -1,5 +1,3 @@
-
-***
 # UI Interface Mockup and Storyboard
 
 Open images in new tab or look in 'cuddly-quack/Documentation' for high quality version.
