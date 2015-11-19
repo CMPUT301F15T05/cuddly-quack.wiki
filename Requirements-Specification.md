@@ -363,11 +363,44 @@ N/A
 | **Related Artifacts** |  |
 ##### Test Cases
 
+#### US04.10.01: As an owner, I can set a trade to complete when the borrower returns the item and the item is now available again.
+##### Use Case 23:  Complete Trade
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner |
+| **Goal** | Owner can set an item to be available again for trading or borrowing |
+| **Trigger** | Owner finds trade and sets that trade to completed |
+| **PreCondition** | Owner has previously borrowed an item and has since been returned by borrower |
+| **PostCondition**| Owner's item is in their inventory and can be traded or borrowed again |
+| **Flow** | 1. Owner indicates to system that they would like to view a list of the trades they are involved in <br> 2. System fetches and displays all trades that the user was involved in <br> 3. Owner selects trade they want to set as completed and then selects option to complete trade |
+| **Exceptions** |2. The owner has not been involved in any trades <br> 2.1 The system presents owner with an error and exits | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+#### US04.11.01: As an owner or borrower, a trade is considered current and in-progress when the item is borrowed. | US04.12.01: As an owner or borrower, I should be able to browse in-progress trades, and complete trades.
+##### Use Case 24:  Trade Status
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner, Borrower |
+| **Goal** | Owner/Borrower can see current and complete trades |
+| **Trigger** | Owner/Borrower wants to see current or complete trades |
+| **PreCondition** | Owner/Borrower has items that have been traded and/or are being traded |
+| **PostCondition**| Owner/Borrower sees the current and complete trades |
+| **Flow** | 1. Owner indicates to system that they would like to view a list of current or completed trades <br> 2. System fetches and displays the relevant list of trades |
+| **Exceptions** |2. The owner does not have any current or complete trades <br> 2.1 The system presents owner with an error and exits | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+
+
 
 #Photographs of Items
 
 #### US06.01.01: As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.
-##### Use Case 23: Add Photo
+##### Use Case 25: Add Photo
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
@@ -383,7 +416,7 @@ N/A
 ##### Test Cases
 
 #### US06.02.01: As an owner, I want to view any attached photograph for an item.
-##### Use Case 24: View Photo
+##### Use Case 26: View Photo
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
@@ -399,7 +432,7 @@ N/A
 ##### Test Cases
 
 #### US06.03.01: As an owner, I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.
-##### Use Case 25: Delete Photo
+##### Use Case 27: Delete Photo
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
@@ -415,7 +448,7 @@ N/A
 ##### Test Cases
 
 #### US06.04.01: As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
-##### Use Case 26: Restrict Image Size
+##### Use Case 28: Restrict Image Size
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | System Admin |
@@ -431,7 +464,7 @@ N/A
 ##### Test Cases
 
 #### US06.05.01: As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.
-##### Use Case 27: Download Photo  
+##### Use Case 29: Download Photo  
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Borrower |
@@ -448,7 +481,7 @@ N/A
 
 #Offline Behaviour
 #### US09.01.01: As an owner, I want to make inventory items while offline, and push changes once I get connectivity.
-##### Use Case 28: Add Item Offline
+##### Use Case 30: Add Item Offline
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner |
@@ -464,7 +497,7 @@ N/A
 ##### Test Cases
 
 ####US09.02.01: As a borrower, I want to make trades while offline, and push changes online once I get connectivity.
-##### Use Case 29: Make Trades Offline
+##### Use Case 31: Make Trades Offline
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Borrower (Owner), Friend |
@@ -480,7 +513,7 @@ N/A
 ##### Test Cases
 
 #### US09.03.01: As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
-##### Use Case 30: Browse Friends Offline
+##### Use Case 32: Browse Friends Offline
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Borrower (Owner) |
@@ -497,7 +530,7 @@ N/A
 
 #Configuration
 #### US10.01.01: As a user, I should be to specify if I download images or not.
-##### Use Case 31: Download Image Preference
+##### Use Case 33: Download Image Preference
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
@@ -513,7 +546,7 @@ N/A
 ##### Test Cases
 
 #### US10.02.01: As a user, I should be able to edit my profile.
-##### Use Case 32: Edit Profile
+##### Use Case 34: Edit Profile
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User  |
@@ -528,4 +561,19 @@ N/A
 | **Related Artifacts** |  |
 ##### Test Cases
 
+#### US11.01.01: As an owner, I want to have a default geolocation (Lat/Long) that will be assigned to my items.
+##### Use Case 35: Edit Profile
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User  |
+| **Goal** | User changes information to make the information they provide to the public more accurate |
+| **Trigger** | User wants to change information about themselves  |
+| **PreCondition** | User is aware of information that should be changed and of the new values of the changed information |
+| **PostCondition**| The user’s profile is changed to reflect the new information |
+| **Flow** | 1. User indicates they would like to change information <br> 2. System presents current values of information in profile <br> 3. User presents system with edited values for the information <br> 4. System saves edited information and presents new values of information |
+| **Exceptions** | 4. System cannot save <br> 4.1 System displays error message and nothing is saved | 
+| **Includes**| User Profile |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
 
