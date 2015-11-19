@@ -107,7 +107,17 @@ US04.09.01
 
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 
+US04.10.01
 
+As an owner, I can set a trade to complete when the borrower returns the item and the item is now available again.
+
+US04.11.01
+
+As an owner or borrower, a trade is considered current and in-progress when the item is borrowed.
+
+US04.12.01
+
+As an owner or borrower, I should be able to browse in-progress trades, and complete trades.
 
 ##Photographs of Items
 
