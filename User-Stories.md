@@ -158,3 +158,37 @@ As a user, I should be able to specify if I download images or not.
 
 US10.02.01
 As a user, I should be to edit my profile.
+
+##Item Geolocation
+
+US11.01.01
+
+As an owner, I want to have a default geolocation (Lat/Long) that will be assigned to my items.
+
+US11.02.01
+
+As a user, I should be able to search for items near my current location (GPS or Lat/long). E.g. hammers within 2 km.
+
+US11.03.01
+
+As an owner, I should be able use the GPS to determine my geolocation.
+
+US11.04.01
+
+As an owner, I should be able to specifically edit the geolocation of each individual item -- items could be located in different locations.
+
+
+
+##Top Traders
+
+US12.01.01
+
+As a user, I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.
+
+
+
+##Item Cloning
+
+US13.01.01
+
+As an owner, I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.
