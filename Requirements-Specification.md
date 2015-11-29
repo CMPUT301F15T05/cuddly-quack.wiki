@@ -564,6 +564,8 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
+#Geolocation
+
 #### US11.01.01: As an owner, I want to have a default geolocation (Lat/Long) that will be assigned to my items.
 ##### Use Case 35: Default Geolocation
 |  Category | Description |   
@@ -580,6 +582,8 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 1. [GeolocationTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/GeolocationTest.java)
+
+# Trade Statistics
 
 #### US12.01.01As a user, I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.
 ##### Use Case 36: Top Traders
