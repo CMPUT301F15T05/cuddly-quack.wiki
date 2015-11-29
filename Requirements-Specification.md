@@ -1,6 +1,6 @@
 #Inventory
 
-#### US01.01.01: As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments. | US01.06.01 As an owner, I want the category for an item to be one of 10 relevant categories for <Thing>.
+#### US01.01.01: As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments. | US01.06.01 As an owner, I want the category for an item to be one of 10 relevant categories for Vehicles.
 ##### Use Case 1:  Add Item
 |  Category | Description |   
 |---|---|  
@@ -15,6 +15,7 @@
 | **Extends** | |
 | **Related Artifacts** | |
 ##### Test Cases
+1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
 ####  US01.02.01: As an owner, I want to view my inventory and its details. 
 ##### Use Case 2:  Browse Inventory
@@ -31,7 +32,7 @@
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
-
+1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
 #### US01.03.01: As an owner, I want to view each of my inventory items.
 ##### Use Case 3:  View Item
@@ -48,7 +49,7 @@
 | **Extends** | Browse Inventory |
 | **Related Artifacts** |  |
 ##### Test Cases
-
+1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
 #### US01.03.01: As an owner, not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be. As an owner, I might use them for trades.
 ##### Use Case 4:  Set Public
@@ -64,8 +65,6 @@
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
-##### Test Cases
-
 
 #### US01.04.01: As an owner, I want to edit and modify inventory items.
 ##### Use Case 5: Modify Items  
@@ -82,6 +81,7 @@
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
 #### US01.05.01: As an owner, I want to delete inventory items.
 ##### Use Case 6:  Delete Item
@@ -97,8 +97,6 @@
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
-##### Test Cases
-
 
 #### US01.07.01: As an owner, I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.
 ##### Use Case 7:  Minimum Navigation
@@ -114,8 +112,7 @@
 | **Includes**| Modify Items |
 | **Extends** |  |
 | **Related Artifacts** |  |
-##### Test Cases
-N/A
+
 
 #Friends
 
@@ -134,6 +131,7 @@ N/A
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
 #### US02.02.01: As an owner, I want to add friends
 ##### Use Case 9:  Add Friend
@@ -150,6 +148,7 @@ N/A
 | **Extends** | Find User |
 | **Related Artifacts** | Friend |
 ##### Test Cases
+1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
 #### US02.03.01: As an owner, I want to remove friends
 ##### Use Case 10: Remove Friend  
@@ -165,7 +164,6 @@ N/A
 | **Includes**|  |
 | **Extends** | |
 | **Related Artifacts** |  |
-##### Test Cases
 
 #### US02.04.01: As an owner or borrower, I will have a profile where by my contact information and city are recorded.
 ##### Use Case 11: User Profile 
@@ -182,6 +180,7 @@ N/A
 | **Extends** |  |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
 #### US02.05.01: As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
 ##### Use Case 12: View Profiles  
@@ -198,6 +197,7 @@ N/A
 | **Extends** | User Profile  |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
 #Browse & Search Inventories of Friends
 #### US03.01.01: As a borrower, I want to search the inventories of my friends. | US03.01.03: As an borrower, I want to search/browse the inventories of my friends by textual query. | US03.01.02: As an borrower, I want to search/browse the inventories of my friends by category.
@@ -215,6 +215,7 @@ N/A
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
 #### US03.02.01: As an owner, any of my publicly shared items will be browseable / searchable by my friends.
 ##### Use Case 14:  Make Items Visible
@@ -231,7 +232,7 @@ N/A
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
-
+1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
 #Trade with Friends
 #### US04.01.01: As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
@@ -249,6 +250,7 @@ N/A
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [TradeTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/TradeTest.java)
 
 #### US04.02.01: As an owner, when a borrower offers a trade I will be notified of the trade.
 ##### Use Case 16:  Notify
@@ -264,7 +266,6 @@ N/A
 | **Includes**| Trade With Friend |
 | **Extends** | |
 | **Related Artifacts** |  |
-##### Test Cases
 
 #### US04.03.01: As an owner, I can accept or decline a trade.
 ##### Use Case 17:  Respond To Trade
@@ -281,6 +282,7 @@ N/A
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [TradeTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/TradeTest.java)
 
 #### US04.04.01: As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
 ##### Use Case 18:  Counter A Trade
@@ -297,6 +299,7 @@ N/A
 | **Extends** | Respond To Trade |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [TradeTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/TradeTest.java)
 
 #### US04.05.01: As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
 ##### Use Case 19: Edit Trade
@@ -313,6 +316,7 @@ N/A
 | **Extends** | Trade With Friend |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [TradeTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/TradeTest.java)
 
 #### US04.06.01: As a borrower, when composing a trade or counter-trade I can delete the trade
 ##### Use Case 20: Delete Trade
@@ -329,6 +333,7 @@ N/A
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [TradeTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/TradeTest.java)
 
 #### US04.07.01: As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 ##### Use Case 21: Email Parties
@@ -345,6 +350,7 @@ N/A
 | **Extends** | Respond To Trade |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [TradeTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/TradeTest.java)
 
 
 #### US04.08.01: As an owner or borrower, I can browse all past and current trades involving me | US04.09.01: As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
@@ -362,6 +368,7 @@ N/A
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [TradeTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/TradeTest.java)
 
 #### US04.10.01: As an owner, I can set a trade to complete when the borrower returns the item and the item is now available again.
 ##### Use Case 23:  Complete Trade
@@ -377,7 +384,6 @@ N/A
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
-##### Test Cases
 
 #### US04.11.01: As an owner or borrower, a trade is considered current and in-progress when the item is borrowed. | US04.12.01: As an owner or borrower, I should be able to browse in-progress trades, and complete trades.
 ##### Use Case 24:  Trade Status
@@ -393,9 +399,6 @@ N/A
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** |  |
-##### Test Cases
-
-
 
 #Photographs of Items
 
@@ -576,4 +579,34 @@ N/A
 | **Extends** | |
 | **Related Artifacts** |  |
 ##### Test Cases
+1. [GeolocationTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/GeolocationTest.java)
 
+#### US12.01.01As a user, I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.
+##### Use Case 36: Top Traders
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner  |
+| **Goal** | Owners will be able to view a list of users who are indicated to be top traders |
+| **Trigger** | Owner selects to view list of top traders |
+| **PreCondition** | User desires to view list of top traders |
+| **PostCondition**| System displays top traders |
+| **Flow** | 1. Owner indicates they would like to see the top traders <br> 2. System calculates standings and returns list of top traders |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+
+#### US13.01.01 As an owner, I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.
+##### Use Case 37: Clone Item
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner  |
+| **Goal** | Owner is able to clone a friend's item for their own trade |
+| **Trigger** | Owner selects to clone an item |
+| **PreCondition** | Owner has an item identical to another user's and wishes to clone the listing |
+| **PostCondition**| A new item identical to the other user's will be created |
+| **Flow** | 1. Owner indicates they would like to view an item <br> 2. System displays said item <br> 3. User indicates they would like to clone the item <br> 4. System creates identical item and adds to inventory |
+| **Exceptions** | | 
+| **Includes**| Add Item |
+| **Extends** | |
+| **Related Artifacts** |  |
