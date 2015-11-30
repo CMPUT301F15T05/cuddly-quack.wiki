@@ -583,10 +583,61 @@
 ##### Test Cases
 1. [GeolocationTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/GeolocationTest.java)
 
-# Trade Statistics
+####US11.02.01: As a user, I should be able to search for items near my current location (GPS or Lat/long). E.g. hammers within 2 km.
+##### Use Case 36: Search Location
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User  |
+| **Goal** | User finds items near current location |
+| **Trigger** | Owner requests close items   |
+| **PreCondition** | User can get their location |
+| **PostCondition**| Shared, friends items within specified distance are shown |
+| **Flow** | 1. User indicates they want items near current location <br> 2. System return items near current location |
+| **Exceptions** | 1. User cannot get current location <br> 1.1 System displays error message | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+1. [GeolocationTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/GeolocationTest.java)
+
+####US11.03.01: As an owner, I should be able use the GPS to determine my geolocation.
+##### Use Case 37: Get Geolocation
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner  |
+| **Goal** | Owners finds current location |
+| **Trigger** | User requests current location   |
+| **PreCondition** |  |
+| **PostCondition**| User knows current location |
+| **Flow** | 1. User requests current geolocation <br> 2. System returns devices current geolocation |
+| **Exceptions** | 1. Device cannot get current location <br> 1.1 System displays error message | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+1. [GeolocationTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/GeolocationTest.java)
+
+####US11.04.01: As an owner, I should be able to specifically edit the geolocation of each individual item -- items could be located in different locations.
+##### Use Case 38: Different Geolocation
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | Owner  |
+| **Goal** | Owners can specify unique geolocations for each item |
+| **Trigger** | Owner specifies location   |
+| **PreCondition** |  |
+| **PostCondition**| Item has a unique location |
+| **Flow** | 1. Owner indicates they would like to assign an item in their inventory a location <br> 2. System sets item's location |
+| **Exceptions** |  | 
+| **Includes**| Default Geolocation, Modify Items |
+| **Extends** | |
+| **Related Artifacts** |  |
+##### Test Cases
+1. [GeolocationTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/GeolocationTest.java)
+
+# Top Traders
 
 #### US12.01.01As a user, I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.
-##### Use Case 36: Top Traders
+##### Use Case 39: Top Traders
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner  |
@@ -600,8 +651,10 @@
 | **Extends** | |
 | **Related Artifacts** |  |
 
+# Item Cloning
+
 #### US13.01.01 As an owner, I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.
-##### Use Case 37: Clone Item
+##### Use Case 40: Clone Item
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | Owner  |
