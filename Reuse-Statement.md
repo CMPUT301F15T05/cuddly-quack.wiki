@@ -6,6 +6,9 @@ The following libraries and images were used in this project:
 ## Gson by Google
 https://github.com/google/gson
 
+## HttpComponents by Apache
+https://hc.apache.org/httpcomponents-client-4.3.x/android-port.html
+
 ## Material Design Icons by Google
 https://github.com/google/material-design-icons
 
