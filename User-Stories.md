@@ -1,4 +1,4 @@
-##Inventory
+## Inventory
 
 US01.01.01
 
@@ -28,7 +28,7 @@ As an owner, I want the category for an item to be one of 10 relevant categories
 US01.07.01
 As an owner, I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.
 
-##Friends
+## Friends
 
 US02.01.01
 
@@ -51,7 +51,7 @@ US02.05.01
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
 
 
-##Browse & Search Inventories of Friends
+## Browse & Search Inventories of Friends
 
 US03.01.01
 
@@ -69,7 +69,7 @@ US03.02.01
 
 As an owner, any of my publicly shared items will be browseable / searchable by my friends.
 
-##Trade with Friends
+## Trade with Friends
 
 US04.01.01
 
@@ -119,7 +119,7 @@ US04.12.01
 
 As an owner or borrower, I should be able to browse in-progress trades, and complete trades.
 
-##Photographs of Items
+## Photographs of Items
 
 US06.01.01
 As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.
@@ -136,9 +136,7 @@ As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
 US06.05.01
 As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.
 
-
-
-##Offline Behaviour
+## Offline Behaviour
 
 US09.01.01
 As an owner, I want to make inventory items while offline, and push changes once I get connectivity.
@@ -149,9 +147,7 @@ As a borrower, I want to make trades while offline, and push changes online once
 US09.03.01
 As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
 
-
-
-##Configuration
+## Configuration
 
 US10.01.01
 As a user, I should be able to specify if I download images or not.
@@ -159,7 +155,7 @@ As a user, I should be able to specify if I download images or not.
 US10.02.01
 As a user, I should be to edit my profile.
 
-##Item Geolocation
+## Item Geolocation
 
 US11.01.01
 
@@ -177,17 +173,13 @@ US11.04.01
 
 As an owner, I should be able to specifically edit the geolocation of each individual item -- items could be located in different locations.
 
-
-
-##Top Traders
+## Top Traders
 
 US12.01.01
 
 As a user, I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.
 
-
-
-##Item Cloning
+## Item Cloning
 
 US13.01.01
 
