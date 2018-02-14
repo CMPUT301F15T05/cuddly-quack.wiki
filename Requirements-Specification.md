@@ -1,4 +1,4 @@
-#Inventory
+# Inventory
 
 #### US01.01.01: As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments. | US01.06.01 As an owner, I want the category for an item to be one of 10 relevant categories for Vehicles.
 ##### Use Case 1:  Add Item
@@ -113,8 +113,7 @@
 | **Extends** |  |
 | **Related Artifacts** |  |
 
-
-#Friends
+# Friends
 
 #### US02.01.01: As an owner, I want to track people I know. Adding a textual username should be enough.
 ##### Use Case 8: Find User  
@@ -199,7 +198,7 @@
 ##### Test Cases
 1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
-#Browse & Search Inventories of Friends
+# Browse & Search Inventories of Friends
 #### US03.01.01: As a borrower, I want to search the inventories of my friends. | US03.01.03: As an borrower, I want to search/browse the inventories of my friends by textual query. | US03.01.02: As an borrower, I want to search/browse the inventories of my friends by category.
 ##### Use Case 13: Search Friends Inventory
 |  Category | Description |   
@@ -234,7 +233,7 @@
 ##### Test Cases
 1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
 
-#Trade with Friends
+# Trade with Friends
 #### US04.01.01: As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
 ##### Use Case 15: Trade With Friend
 |  Category | Description |   
@@ -400,7 +399,7 @@
 | **Extends** | |
 | **Related Artifacts** |  |
 
-#Photographs of Items
+# Photographs of Items
 
 #### US06.01.01: As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.
 ##### Use Case 25: Add Photo
@@ -482,7 +481,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-#Offline Behaviour
+# Offline Behaviour
 #### US09.01.01: As an owner, I want to make inventory items while offline, and push changes once I get connectivity.
 ##### Use Case 30: Add Item Offline
 |  Category | Description |   
@@ -499,7 +498,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-####US09.02.01: As a borrower, I want to make trades while offline, and push changes online once I get connectivity.
+#### US09.02.01: As a borrower, I want to make trades while offline, and push changes online once I get connectivity.
 ##### Use Case 31: Make Trades Offline
 |  Category | Description |   
 |---|---|  
@@ -531,7 +530,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-#Configuration
+# Configuration
 #### US10.01.01: As a user, I should be to specify if I download images or not.
 ##### Use Case 33: Download Image Preference
 |  Category | Description |   
@@ -564,7 +563,7 @@
 | **Related Artifacts** |  |
 ##### Test Cases
 
-#Geolocation
+# Geolocation
 
 #### US11.01.01: As an owner, I want to have a default geolocation (Lat/Long) that will be assigned to my items.
 ##### Use Case 35: Default Geolocation
@@ -583,7 +582,7 @@
 ##### Test Cases
 1. [GeolocationTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/GeolocationTest.java)
 
-####US11.02.01: As a user, I should be able to search for items near my current location (GPS or Lat/long). E.g. hammers within 2 km.
+#### US11.02.01: As a user, I should be able to search for items near my current location (GPS or Lat/long). E.g. hammers within 2 km.
 ##### Use Case 36: Search Location
 |  Category | Description |   
 |---|---|  
@@ -600,7 +599,7 @@
 ##### Test Cases
 1. [GeolocationTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/GeolocationTest.java)
 
-####US11.03.01: As an owner, I should be able use the GPS to determine my geolocation.
+#### US11.03.01: As an owner, I should be able use the GPS to determine my geolocation.
 ##### Use Case 37: Get Geolocation
 |  Category | Description |   
 |---|---|  
@@ -617,7 +616,7 @@
 ##### Test Cases
 1. [GeolocationTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/GeolocationTest.java)
 
-####US11.04.01: As an owner, I should be able to specifically edit the geolocation of each individual item -- items could be located in different locations.
+#### US11.04.01: As an owner, I should be able to specifically edit the geolocation of each individual item -- items could be located in different locations.
 ##### Use Case 38: Different Geolocation
 |  Category | Description |   
 |---|---|  
