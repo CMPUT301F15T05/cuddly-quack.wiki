@@ -8,10 +8,10 @@ The team consists of:
 * Conner Dunn (nettapper)
 
 # Reference Documentation
-* [[User Stories|User-Stories]]
+[[User Stories|User-Stories]]
 
 # Meeting Minutes
-* [[Google Document of Lab Meetings Minutes|https://docs.google.com/document/d/1mKbxD5kiMrdHEv4juB16vVDIQh7xFCS5raqj90yNPqE/edit?usp=sharing]]
+[[Google Document of Lab Meetings Minutes|https://docs.google.com/document/d/1mKbxD5kiMrdHEv4juB16vVDIQh7xFCS5raqj90yNPqE/edit?usp=sharing]]
 
 # Project Part 2
 1. [[Requirements Specification|Requirements-Specification]]
