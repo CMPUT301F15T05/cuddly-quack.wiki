@@ -15,6 +15,3 @@ https://github.com/google/material-design-icons
 ## Sliding Tab Strip and Sliding Tab Layout by Google
 https://developer.android.com/samples/SlidingTabsBasic/src/com.example.android.common/view/SlidingTabStrip.html
 https://developer.android.com/samples/SlidingTabsBasic/src/com.example.android.common/view/SlidingTabLayout.html
-
-
-hi
